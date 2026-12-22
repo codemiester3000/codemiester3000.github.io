@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8Q688K7752.com.owenkhoury.screenduel"],
+        "components": [{ "/": "/screenduel-site/join*", "comment": "Duel invites" }]
+      }
+    ]
+  }
+}
